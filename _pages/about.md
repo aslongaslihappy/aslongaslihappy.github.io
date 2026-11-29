@@ -12,6 +12,8 @@ Hello, I am **李天恩 / Tianen Li**. My research explores how intelligent opti
 
 My work focuses on multi-objective optimization, computational intelligence and evolutionary optimization, deep reinforcement learning, and operations research. I study their applications in flexible job shop scheduling, coordinated AGV scheduling, and large-language-model-assisted automated algorithm design.
 
+I welcome any corrections or feedback on errors or oversights.
+
 ## Research Interests
 
 - Multi-objective Optimization
