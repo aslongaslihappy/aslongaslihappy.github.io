@@ -18,8 +18,6 @@ My work focuses on multi-objective optimization, computational intelligence and 
 - Evolutionary Computation
 - Deep Reinforcement Learning
 - Flexible Job Shop Scheduling
-- Automated Algorithm Design with LLMs
-- Operations Research
 
 ## Selected Publications
 
@@ -29,4 +27,3 @@ My work focuses on multi-objective optimization, computational intelligence and 
 
 **Tianen Li**, Kai Chen, Xiaojun Shi, et al. A deep Q-network enhanced variable neighborhood search algorithm based on NSGA-II for the multi-AGV flexible job shop scheduling problem with battery constraint[J]. **Computers & Operations Research**, 2026, 192: 107500. DOI: [10.1016/j.cor.2026.107500](https://doi.org/10.1016/j.cor.2026.107500).
 
-[View all publications](/publications/)
