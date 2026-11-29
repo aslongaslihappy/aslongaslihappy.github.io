@@ -9,18 +9,9 @@ author_profile: true
 
 - [About](/)
 - [Publications](/publications/)
-- [Projects](/portfolio/)
-- [CV](/cv/)
 
 ## Publications
 
 {% for post in site.publications reversed %}
 - [{{ post.title }}]({{ post.url }})
 {% endfor %}
-
-## Projects
-
-{% for post in site.portfolio %}
-- [{{ post.title }}]({{ post.url }})
-{% endfor %}
-

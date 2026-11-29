@@ -30,11 +30,3 @@ My work focuses on multi-objective optimization, computational intelligence and 
 **Tianen Li**, Kai Chen, Xiaojun Shi, et al. A deep Q-network enhanced variable neighborhood search algorithm based on NSGA-II for the multi-AGV flexible job shop scheduling problem with battery constraint[J]. **Computers & Operations Research**, 2026, 192: 107500. DOI: [10.1016/j.cor.2026.107500](https://doi.org/10.1016/j.cor.2026.107500).
 
 [View all publications](/publications/)
-
-## Selected Projects
-
-- [NSGA-II-FJSP](/portfolio/nsga2-fjsp/) — Multi-objective flexible job shop scheduling
-- [NSGA-II-FJSP-AGVs](/portfolio/nsga2-fjsp-agvs/) — Integrated scheduling with automated guided vehicles
-- [MILP-FJSP-Gurobi](/portfolio/milp-fjsp-gurobi/) — Mathematical programming model and solver
-
-[View all projects](/portfolio/)
